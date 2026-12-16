@@ -1,0 +1,2 @@
+pypdf[crypto]>=5
+python-docx>=1.1
